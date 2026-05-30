@@ -67,7 +67,6 @@ Dans ce lab, j'ai extrait manuellement des artifacts depuis des emails de phishi
 - Sublime Text 2
 - whois.domaintools.com
 - PowerShell (Get-FileHash)
-
 ---
 
 ## Ce que j'ai appris
@@ -76,3 +75,4 @@ Dans ce lab, j'ai extrait manuellement des artifacts depuis des emails de phishi
 - Identifier les champs clés d'un email suspect
 - Faire un Reverse DNS Lookup
 - Hasher une pièce jointe avec PowerShell
+- Fishtool for automatic collecting artefacts
